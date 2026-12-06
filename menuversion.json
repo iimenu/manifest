@@ -1,8 +1,8 @@
 {
-  "version": "1.2.8",
-  "sha256": "b5ac1be1013fcd1c9fcbfc99aeceef2ec2aaabee9b0b7eb5aeddd35044bd3659",
-  "downloadUrl": "https://github.com/iimenu/project/releases/download/1.2.8/ii.Reborn.dll",
-  "releaseUrl": "https://github.com/iimenu/project/releases/tag/1.2.8",
-  "timestamp": "2026-12-05T23Z",
-  "signature": "bomkAv/9JFKsWUCAF3HUslWmU4DRkZLG/xRQmVZYaFm2tS6zHv6TOZLgL8jBJEHSGsgai/bHsxzurPSF6aHUbw=="
+  "version": "1.2.7",
+  "sha256": "0178162a60373ea8daf0390aebe017288e75d42aa2c1f5a7ad3c69219504c9f7",
+  "downloadUrl": "https://github.com/iimenu/project/releases/download/1.2.7.1/ii.Reborn.dll",
+  "releaseUrl": "https://github.com/iimenu/project/releases/tag/1.2.7.1",
+  "timestamp": "2026-12-06T15Z",
+  "signature": "twuFZYiv9hkRbckzIgLS5fydnak29XXXtZZ+cK1FTec/kbjgRfcmXNs1T3zLnDoCXiHo7OejIkKsUh1U7gIMXQ=="
 }
